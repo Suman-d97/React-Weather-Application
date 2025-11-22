@@ -1,0 +1,63 @@
+
+.weather{
+    place-self: center;
+    padding: 40px;
+    border-radius: 10px;
+    background: linear-gradient(-40deg, rgb(237, 237, 127),rgb(22, 57, 235));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.search-bar input{
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 18px;
+    font-size: 15px;
+    color: #000;
+}
+.search-bar img{
+    border-radius: 50%;
+    padding: 12px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.icon{
+    width: 120px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+.country{
+    font-size: 25px;
+    padding: 5px 8px;
+    font-weight: 500;
+}
+.temp{
+    font-size: 19px;
+}
+.data{
+    width: 100%;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.data .col{
+    font-size: 13px;
+
+}
+.data .col span{
+    display: block;
+    font-size: 18px;
+}
+.data .col img{
+    width: 32px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
